@@ -31,12 +31,12 @@
 
 | 项目 | 内容 |
 |------|------|
-| **阶段** | **深挖进行中** · 专题 5 LayerNorm |
-| **当前专题** | [`05_Example37_LayerNorm.md`](05_Example37_LayerNorm.md) · 尚未开讲 |
+| **阶段** | **深挖进行中** · 专题 5 LayerNorm（站 1–5 已讲，细节待定） |
+| **当前专题** | [`05_Example37_LayerNorm.md`](05_Example37_LayerNorm.md) · 三炮、统计量槽、第三炮融合位置已记 |
 | **专题日志** | `01`…`08` 各一份，见本目录；总清单仍见 [`POST_EXAMPLES_DEEP_DIVE.md`](POST_EXAMPLES_DEEP_DIVE.md) |
 | **建议回访顺序（可调）** | 1 完整 GEMM 栈 → 2/24 Grouped → 3/35 Softmax → 4/36 Gather → 5/37 LN → 6/41 FMHA → 7/45 Dual → 8/47 StreamK |
 
-**下次开场可以说：**「开始专题 5 LayerNorm」
+**下次开场可以说：**「继续专题 5 LayerNorm 细节」或「专题 5 收束」
 
 **上次停在：** 2026-12-01 · 专题 4 已收（example 36：Gather 用索引算地址再 `cp.async`，Scatter 用索引算地址再 `st.global`）。
 

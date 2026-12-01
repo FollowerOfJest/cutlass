@@ -10,7 +10,7 @@
 | 前置条件 | 内容 |
 |----------|------|
 | 何时开始 | **examples 按约定路径全部过完之后**，并按需补完理论（尤其 Attention / Flash），再认真回访各专题 |
-| 当前 | **专题 5 未开始**；1–4 已收 |
+| 当前 | **专题 5 进行中**（站 1–5 已讲，细节待定）；1–4 已收 |
 | 用户约定 | 每专题单独一份日志：`learning_log/01_…` … `08_…`；本文件仍是总清单 |
 
 ---
@@ -162,7 +162,7 @@
 - `include/cutlass/gemm/kernel/default_gemm_layernorm_mainloop_fusion.h`（及 threadblock 实现）  
 - Visitor / `ApplyFinalReduction` 仍在 example 的 `gemm_with_layernorm.h`
 
-**状态：** ⬜ 未开始（等 examples 收尾；**37 主线已学完，必须回访；优先抠 MainloopFusion**）
+**状态：** 🔄 进行中（2026-12-01）。三炮结构、第一炮统计量槽、第二炮 `ApplyFinalReduction`、第三炮 `LayernormScaleBiasTransform` 融合点已记入 `05_Example37_LayerNorm.md`；线程映射与数值细节未细看。
 
 ---
 
